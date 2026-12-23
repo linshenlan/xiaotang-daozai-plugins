@@ -52,9 +52,9 @@
       "key": "size",
       "label": "形象大小",
       "type": "number",
-      "default": "44",
+      "default": "64",
       "min": 24.0,
-      "max": 96.0,
+      "max": 120.0,
       "step": 2.0,
       "unit": "px",
       "precision": 0
